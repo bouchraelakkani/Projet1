@@ -17,7 +17,7 @@ class SecondActivity : AppCompatActivity() {
         val nom = intent.getStringExtra("nom")
         val prix = intent.getStringExtra("prix")
         val admin = intent.getBooleanExtra("admin", false)
-
+// comentsfkjslfkjsf
         resultat.text = "Produit : $nom\nPrix : $prix\nAdmin : $admin"
      }
 }
