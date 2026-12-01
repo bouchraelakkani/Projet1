@@ -13,7 +13,7 @@ class SecondActivity : AppCompatActivity() {
         var name = intent.getStringExtra("name")
 
         val resultat = findViewById<TextView>(R.id.resultat)
-
+        val nom2 = intent.getStringExtra("nom")
         val nom = intent.getStringExtra("nom")
         val prix = intent.getStringExtra("prix")
         val admin = intent.getBooleanExtra("admin", false)
